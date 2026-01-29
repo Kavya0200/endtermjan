@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Habit Tracker - Web Dev II Project</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="main-container">
+        <header class="page-header">
+            <h1>🌟 My Habit Tracker</h1>
+            <div class="today-date" id="todayDate">Loading...</div>
+        </header>
+
+        <div class="streak-area" id="streakArea" style="display: none;">
+            Current Streak: <span id="streakNum">0</span> days
+        </div>
+
+        <form class="new-habit-form" id="newHabitForm">
+            <div class="form-inputs">
+                <input type="text" id="habitInput" placeholder="What habit? (e.g. Drink water)">
+                <input type="number" id="goalInput" placeholder="Goal (e.g. 8)" min="1" max="50">
+            </div>
+            <button type="submit" class="add-btn">+ Add Habit</button>
+        </form>
+
+        <div class="habits-area" id="habitsArea">
+            <div class="no-habits" id="noHabits">
+                Add your first habit to start tracking!
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

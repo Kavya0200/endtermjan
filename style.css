@@ -1,0 +1,195 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #f5f7fa 0%, #e4e9f0 100%);
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.main-container {
+    max-width: 650px;
+    margin: 0 auto;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    overflow: hidden;
+}
+
+.page-header {
+    background: linear-gradient(135deg, #4a90e2, #357abd);
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+.page-header h1 {
+    font-size: 2em;
+    margin-bottom: 5px;
+}
+
+.today-date {
+    font-size: 1.1em;
+    opacity: 0.9;
+}
+
+.streak-area {
+    background: #10b981;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    font-weight: 600;
+}
+
+.new-habit-form {
+    padding: 25px;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.form-inputs {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 15px;
+}
+
+.form-inputs input {
+    flex: 1;
+    padding: 12px 16px;
+    border: 2px solid #d1d5db;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+.form-inputs input:focus {
+    outline: none;
+    border-color: #4a90e2;
+    box-shadow: 0 0 0 3px rgba(74, 144, 226, 0.1);
+}
+
+.add-btn {
+    width: 100%;
+    padding: 12px;
+    background: #4a90e2;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.add-btn:hover {
+    background: #357abd;
+}
+
+.habits-area {
+    padding: 25px;
+    max-height: 450px;
+    overflow-y: auto;
+}
+
+.habit-box {
+    display: flex;
+    align-items: center;
+    padding: 16px;
+    margin-bottom: 12px;
+    background: #f8fafc;
+    border-radius: 10px;
+    border-left: 4px solid #f59e0b;
+}
+
+.habit-box:hover {
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.habit-box.done {
+    border-left-color: #10b981;
+    background: #f0fdf4;
+}
+
+.habit-text {
+    flex: 1;
+    font-weight: 600;
+    margin-right: 15px;
+}
+
+.progress-circle {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    background: conic-gradient(#f59e0b 0deg, #f1f5f9 0deg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    margin-right: 15px;
+    position: relative;
+}
+
+.progress-circle::after {
+    content: '';
+    position: absolute;
+    width: 42px;
+    height: 42px;
+    background: white;
+    border-radius: 50%;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.habit-buttons {
+    display: flex;
+    gap: 8px;
+}
+
+.habit-buttons button {
+    padding: 8px 14px;
+    border: none;
+    border-radius: 6px;
+    font-size: 13px;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+.btn-plus {
+    background: #10b981;
+    color: white;
+}
+
+.btn-plus.disabled {
+    background: #9ca3af;
+    cursor: not-allowed;
+}
+
+.btn-reset {
+    background: #f59e0b;
+    color: white;
+}
+
+.btn-delete {
+    background: #ef4444;
+    color: white;
+}
+
+.no-habits {
+    text-align: center;
+    padding: 50px 20px;
+    color: #6b7280;
+    font-size: 1.1em;
+}
+
+@media (max-width: 650px) {
+    .form-inputs {
+        flex-direction: column;
+    }
+    .habit-box {
+        flex-direction: column;
+        text-align: center;
+        gap: 12px;
+    }
+}
